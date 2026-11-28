@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Add vocal stations and Venice Classic Radio to the committed Free Radio catalog.
+"""Add vocal stations and Venice Classic Radio to the committed Internet Radio Turner catalog.
 
 Reads src/free-radio.json, fills a homepage on every existing entry, appends
 stations that are not already present, and splices the same JSON into the
