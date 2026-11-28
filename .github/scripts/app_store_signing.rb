@@ -1,6 +1,6 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
-# Registers the Free Radio bundle ID and makes sure this Mac can sign with an
+# Registers the Internet Radio Turner bundle ID and makes sure this Mac can sign with an
 # Apple Distribution certificate and an App Store provisioning profile.
 # Reads ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, and PROFILE_NAME.
 # Writes a shell env file. Does not print the key, the token, or the team id.
@@ -15,7 +15,7 @@ require "time"
 
 API = "https://api.appstoreconnect.apple.com".freeze
 BUNDLE_ID = "com.ouijabored66.freeradio".freeze
-BUNDLE_NAME = "Free Radio".freeze
+BUNDLE_NAME = "Internet Radio Turner".freeze
 
 def die(message)
   warn message
@@ -122,7 +122,7 @@ def create_distribution_cert(token, work)
   ok = system(
     "openssl", "req", "-new", "-newkey", "rsa:2048", "-nodes",
     "-keyout", key_path, "-out", csr_path,
-    "-subj", "/CN=Free Radio Distribution"
+    "-subj", "/CN=Internet Radio Turner Distribution"
   )
   die("Could not make a certificate request.") unless ok
   File.chmod(0o600, key_path)
