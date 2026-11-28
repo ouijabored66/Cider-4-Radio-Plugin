@@ -1,4 +1,4 @@
-"""Read the shared Free Radio catalog and search it locally."""
+"""Read the shared Internet Radio Turner catalog and search it locally."""
 
 import json
 import os
