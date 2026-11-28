@@ -1,4 +1,4 @@
-"""Free Radio desktop app. Run with `python3 -m free_radio` or /usr/bin/free-radio."""
+"""Internet Radio Turner desktop app. Run with `python3 -m free_radio` or /usr/bin/free-radio."""
 
 import argparse
 import os
@@ -60,13 +60,13 @@ def main(argv=None):
     try:
         return _run(argv)
     except Exception as error:
-        _note(f"Free Radio failed: {error}")
+        _note(f"Internet Radio Turner failed: {error}")
         return 1
 
 
 def _run(argv):
-    parser = argparse.ArgumentParser(prog="free-radio", description="Play the Free Radio library")
-    parser.add_argument("--version", action="version", version=f"Free Radio {__version__}")
+    parser = argparse.ArgumentParser(prog="free-radio", description="Play the Internet Radio Turner library")
+    parser.add_argument("--version", action="version", version=f"Internet Radio Turner {__version__}")
     parser.add_argument("--play", metavar="ID", help="Start playback of a catalog station id")
     parser.add_argument(
         "--quit-after",
@@ -87,7 +87,7 @@ def _run(argv):
         window = RadioWindow(app, groups, stations, player)
         window_box["window"] = window
         window.present()
-        _note("Free Radio window shown")
+        _note("Internet Radio Turner window shown")
         if args.play and not window.play_id(args.play):
             _note(f"No station {args.play}")
             app.quit()
