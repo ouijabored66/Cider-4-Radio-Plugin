@@ -102,12 +102,12 @@ try {
             $exitCode = $proc.ExitCode
             if (Test-Path -LiteralPath $log) { $text = Get-Content -LiteralPath $log -Raw }
             Write-Host $text
-            if ($exitCode -eq 0 -and $text -match "Stream connected" -and $text -match "Free Radio window shown") {
+            if ($exitCode -eq 0 -and $text -match "Stream connected" -and $text -match "Internet Radio Turner window shown") {
                 break
             }
         }
         if ($exitCode -ne 0) { throw "$($case.Id) exited $exitCode" }
-        if ($text -notmatch "Free Radio window shown") { throw "$($case.Id) did not show the window" }
+        if ($text -notmatch "Internet Radio Turner window shown") { throw "$($case.Id) did not show the window" }
         if ($text -notmatch "Stream connected") { throw "$($case.Id) did not connect" }
     }
     $pluginLog = Get-Content -LiteralPath (Join-Path $env:TEMP "freeradio-test-mp3.log") -Raw
