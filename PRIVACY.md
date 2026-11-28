@@ -1,12 +1,12 @@
-# Free Radio Privacy Policy
+# Internet Radio Turner Privacy Policy
 
 Last updated: November 19, 2026
 
-Free Radio is an internet radio app for iPhone. This page explains what the app does with your information.
+Internet Radio Turner is an internet radio app for iPhone. This page explains what the app does with your information.
 
 ## What we collect
 
-Nothing. Free Radio has no account, no sign-in, no ads, no analytics, and no tracking. The developer does not collect, store, sell, or share any personal data.
+Nothing. Internet Radio Turner has no account, no sign-in, no ads, no analytics, and no tracking. The developer does not collect, store, sell, or share any personal data.
 
 ## What stays on your phone
 
@@ -18,11 +18,11 @@ To show and play stations, the app requests station lists from public radio dire
 
 ## Content
 
-Free Radio does not host, own, or control any radio stream or station content. It only lists stations from public directories and plays each station's own public stream. Each station owns its stream and content.
+Internet Radio Turner does not host, own, or control any radio stream or station content. It only lists stations from public directories and plays each station's own public stream. Each station owns its stream and content.
 
 ## Children
 
-Free Radio does not knowingly collect information from anyone, including children.
+Internet Radio Turner does not knowingly collect information from anyone, including children.
 
 ## Changes
 
