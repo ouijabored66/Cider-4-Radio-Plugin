@@ -79,9 +79,9 @@ async function search() {
     </section>
 
     <section v-if="!searched" class="radio-library">
-      <h2>Free Radio</h2>
+      <h2>Internet Radio Turner</h2>
       <p class="radio-note">{{ libraryCount }} instrumental stations from your library. Pick a group, or search.</p>
-      <div class="radio-groups" role="tablist" aria-label="Free Radio groups">
+      <div class="radio-groups" role="tablist" aria-label="Internet Radio Turner groups">
         <button
           v-for="group in freeRadioGroups"
           :key="group.id"
@@ -98,7 +98,7 @@ async function search() {
     </section>
 
     <p v-for="source in failed" :key="source" class="radio-note">
-      {{ source }} search couldn't be reached. Stations already in your Free Radio library are still listed.
+      {{ source }} search couldn't be reached. Stations already in your Internet Radio Turner library are still listed.
     </p>
     <p v-if="searched && !stations.length && !searching" class="radio-note">No stations found.</p>
 
