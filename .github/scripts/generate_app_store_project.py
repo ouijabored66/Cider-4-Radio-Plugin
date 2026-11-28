@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate a temporary Xcode app project for the Free Radio App Store archive.
+"""Generate a temporary Xcode app project for the Internet Radio Turner App Store archive.
 
 The ios/ directory is an xtool Swift package, so this writes an iPhone app
 project that compiles those sources and includes Info.plist and AppIcon.
@@ -19,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 IOS = ROOT / "ios"
 BUNDLE_ID = "com.ouijabored66.freeradio"
-DISPLAY_NAME = "Free Radio"
+DISPLAY_NAME = "Internet Radio Turner"
 MARKETING_VERSION = "1.1.1"
 TARGET_NAME = "FreeRadio"
 DEPLOYMENT_TARGET = "17.0"
