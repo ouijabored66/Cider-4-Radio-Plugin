@@ -1,6 +1,6 @@
 [Desktop Entry]
-Name=Free Radio
-Comment=Play the Free Radio library
+Name=Internet Radio Turner
+Comment=Play the Internet Radio Turner library
 Exec=free-radio
 Icon=free-radio
 Terminal=false
