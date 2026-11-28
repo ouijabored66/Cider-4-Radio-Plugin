@@ -74,8 +74,8 @@ Depends: python3,
  ca-certificates
 Recommends: gstreamer1.0-alsa | pipewire-audio
 Installed-Size: ${INSTALLED_SIZE}
-Description: Free internet radio, without Cider
- Plays the same Free Radio library as the Cider plugin: SomaFM,
+Description: Internet radio, without Cider
+ Plays the same Internet Radio Turner library as the Cider plugin: SomaFM,
  Radio Browser, Icecast, TuneIn, and Venice Classic Radio.
  .
  This package does not need Cider. It is a GTK application.
