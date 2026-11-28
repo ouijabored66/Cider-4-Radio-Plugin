@@ -203,7 +203,7 @@ enum RadioAPI {
         }
     }
 
-    /// Merged search over the Free Radio library and the five directories.
+    /// Merged search over the Internet Radio Turner library and the five directories.
     /// A failing directory is reported in `failed`; library matches still appear.
     /// A directory hit that is already in the library is replaced by the library copy.
     static func search(_ query: String) async -> SearchResult {
