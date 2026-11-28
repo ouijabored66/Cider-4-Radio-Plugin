@@ -42,7 +42,7 @@ function toStation(entry: CatalogStation): Station {
 const groups = catalog.groups as CatalogGroup[];
 const entries = catalog.stations as CatalogStation[];
 
-/** The Free Radio library, in playlist order, grouped the way the export is grouped. */
+/** The Internet Radio Turner library, in playlist order, grouped the way the export is grouped. */
 export const freeRadioGroups: FreeRadioGroup[] = groups.map((group) => ({
   id: group.id,
   name: group.name,
