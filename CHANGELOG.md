@@ -8,7 +8,7 @@ DR P6 Beat (TuneIn s45455) plays from DR's own stream, `https://live-icy.dr.dk/A
 
 ### 0.3.2
 
-Free Radio for Linux is a GTK app in [linux-app/](linux-app/). It plays the same 813-station library and does not need Cider. Favorites are saved in `~/.config/free-radio/favorites.json`. `scripts/build-deb.sh` builds `free-radio_0.3.2_all.deb`.
+Internet Radio Turner for Linux is a GTK app in [linux-app/](linux-app/). It plays the same 813-station library and does not need Cider. Favorites are saved in `~/.config/free-radio/favorites.json`. `scripts/build-deb.sh` builds `free-radio_0.3.2_all.deb`.
 
 ### 0.3.1
 
@@ -20,7 +20,7 @@ On Linux the script uses `~/.config/sh.cider.genten/plugins`. It uses the Flatpa
 
 ## 0.3.0 / iOS 1.1.1 — 2026-11-14
 
-The Free Radio library is built into the Cider plugin and the iPhone app. The plugin release stays **0.3.0**. The iPhone app is **1.1.1**.
+The Internet Radio Turner library is built into the Cider plugin and the iPhone app. The plugin release stays **0.3.0**. The iPhone app is **1.1.1**.
 
 ### Library (813)
 
@@ -44,7 +44,7 @@ SomaFM, the Icecast directory and iptv-org joined TuneIn and Radio Browser in th
 
 ## iOS 1.0 — 2026-11-10
 
-First Free Radio iPhone build: Radio Browser, TuneIn, SomaFM, Icecast and iptv-org, with favorites and lock-screen playback.
+First Internet Radio Turner iPhone build: Radio Browser, TuneIn, SomaFM, Icecast and iptv-org, with favorites and lock-screen playback.
 
 ## 0.1.1 — 2026-11-07
 
