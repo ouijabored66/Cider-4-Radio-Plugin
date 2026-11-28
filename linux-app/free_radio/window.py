@@ -1,4 +1,4 @@
-"""Browse the Free Radio library and play a station."""
+"""Browse the Internet Radio Turner library and play a station."""
 
 import threading
 
@@ -62,7 +62,7 @@ class StationRow(Gtk.Box):
 
 class RadioWindow(Adw.ApplicationWindow):
     def __init__(self, app, groups, stations, player, favorites=None):
-        super().__init__(application=app, title="Free Radio")
+        super().__init__(application=app, title="Internet Radio Turner")
         self.set_default_size(760, 640)
         self.groups = groups
         self.stations = stations
