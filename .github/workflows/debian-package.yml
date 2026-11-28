@@ -1,4 +1,4 @@
-# Build the Free Radio .deb and attach it to a GitHub Release.
+# Build the Internet Radio Turner .deb and attach it to a GitHub Release.
 # The package is published only as a release asset on this repository.
 
 name: Debian package
