@@ -1,5 +1,5 @@
 # -*- mode: python ; coding: utf-8 -*-
-"""Freeze Free Radio. The MSYS2 GTK and GStreamer files are copied in afterwards."""
+"""Freeze Internet Radio Turner. The MSYS2 GTK and GStreamer files are copied in afterwards."""
 
 import os
 
