@@ -1,4 +1,4 @@
-# Build the Free Radio Windows app.
+# Build the Internet Radio Turner Windows app.
 # A push uploads dist/FreeRadio-windows.zip as a workflow artifact.
 # A published release also attaches that zip to the release.
 # Already published releases are left as they are.
