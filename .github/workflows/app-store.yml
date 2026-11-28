@@ -1,4 +1,4 @@
-# Signs Free Radio for the App Store and uploads it to App Store Connect.
+# Signs Internet Radio Turner for the App Store and uploads it to App Store Connect.
 # Run it by hand from the Actions tab. It does not run on push or on a pull request.
 
 name: App Store
@@ -109,7 +109,7 @@ jobs:
           audio=$(/usr/libexec/PlistBuddy -c 'Print :UIBackgroundModes:0' "$APP/Info.plist")
           media=$(/usr/libexec/PlistBuddy -c 'Print :NSAppTransportSecurity:NSAllowsArbitraryLoadsForMedia' "$APP/Info.plist")
           test "$phone_id" = "com.ouijabored66.freeradio"
-          test "$phone_name" = "Free Radio"
+          test "$phone_name" = "Internet Radio Turner"
           test "$phone_ver" = "1.1.1"
           test "$phone_build" = "$build"
           test "$phone_build" -gt 3
@@ -173,7 +173,7 @@ jobs:
           test -f "$built/AppIcon-1024.png"
           test -f "$built/embedded.mobileprovision"
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$built/Info.plist")" = "com.ouijabored66.freeradio"
-          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleDisplayName' "$built/Info.plist")" = "Free Radio"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleDisplayName' "$built/Info.plist")" = "Internet Radio Turner"
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$built/Info.plist")" = "1.1.1"
           ipa_build=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$built/Info.plist")
           test "$ipa_build" -gt 3
@@ -181,6 +181,6 @@ jobs:
           codesign --verify --strict "$built"
           xcrun altool --upload-app -f "$ipa" -t ios --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER_ID"
           {
-            echo "### Free Radio 1.1.1 (${ipa_build})"
+            echo "### Internet Radio Turner 1.1.1 (${ipa_build})"
             echo "Uploaded the iOS archive to App Store Connect."
           } >> "$GITHUB_STEP_SUMMARY"
