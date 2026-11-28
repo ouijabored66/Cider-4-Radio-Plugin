@@ -95,7 +95,7 @@ struct StationsHomeView: View {
                 }
             }
         } header: {
-            Text("Free Radio")
+            Text("Internet Radio Turner")
         } footer: {
             Text("\(FreeRadioCatalog.stations.count) instrumental stations from your library.")
         }
@@ -123,14 +123,14 @@ struct StationsHomeView: View {
 
     @ViewBuilder private var searchContent: some View {
         ForEach(model.failed, id: \.self) { s in
-            Section { NoteText(text: "\(s.rawValue) search couldn't be reached. Stations already in your Free Radio library are still listed.") }
+            Section { NoteText(text: "\(s.rawValue) search couldn't be reached. Stations already in your Internet Radio Turner library are still listed.") }
         }
         if model.searching {
             Section { ProgressView().frame(maxWidth: .infinity) }
         } else if model.searched && model.results.isEmpty {
             Section { NoteText(text: "No stations found.") }
         } else if !model.searched {
-            Section { NoteText(text: "Press search to look in your Free Radio library, TuneIn, Radio Browser, SomaFM, Icecast and iptv-org.") }
+            Section { NoteText(text: "Press search to look in your Internet Radio Turner library, TuneIn, Radio Browser, SomaFM, Icecast and iptv-org.") }
         } else {
             Section("Results") { ForEach(model.results) { StationRow(station: $0) } }
         }
@@ -175,7 +175,7 @@ struct FreeRadioGroupView: View {
             }
         }
         .listStyle(.insetGrouped)
-        .navigationTitle(group?.name ?? "Free Radio")
+        .navigationTitle(group?.name ?? "Internet Radio Turner")
         .navigationBarTitleDisplayMode(.inline)
     }
 }
