@@ -1,19 +1,19 @@
 # Cider 4 Radio Plugin
 
-Free internet radio plugin for Cider 4. It opens on the Free Radio library (819 stations, singing and instrumental) and can also search TuneIn, Radio Browser, SomaFM, the Icecast directory and iptv-org.
+Internet radio plugin for Cider 4. It opens on the Internet Radio Turner library (819 stations, singing and instrumental) and can also search TuneIn, Radio Browser, SomaFM, the Icecast directory and iptv-org.
 
 The short steps below are for a first install. Paths, package scripts, and the other systems are further down.
 
 ## Easy way: Windows app
 
-This is the Free Radio window by itself. You do not install Cider.
+This is the Internet Radio Turner window by itself. You do not install Cider.
 
 1. Open the [v0.3.4 release](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/tag/v0.3.4).
 2. Under **Assets**, download [FreeRadio-windows.zip](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/download/v0.3.4/FreeRadio-windows.zip).
 3. Open the zip. In File Explorer, click **Extract all**, then **Extract**. Leave the files together. `FreeRadio.exe` only works in that folder.
 4. Double-click **FreeRadio.exe**.
 5. Windows SmartScreen says it protected your PC. The app is unsigned, so that message is expected. Click **More info**, then **Run anyway**.
-6. A window titled **Free Radio** opens. The station list starts on **SomaFM**. Along the bottom: a play button, a stop button, a star, the word **Stopped**, and a volume slider.
+6. A window titled **Internet Radio Turner** opens. The station list starts on **SomaFM**. Along the bottom: a play button, a stop button, a star, the word **Stopped**, and a volume slider.
 7. Click a station name. The bottom line changes to that station, then **Connecting…**, then **Playing**, or the song name the station sends. The bottom play button plays the highlighted row. The stop button stops it.
 8. There is no box for your own station address. The stations are already in the list. Click the star on a row to keep it. **Favorites**, at the top left, shows the starred stations. The search box says **Search stations**. The menu at the top right starts on **SomaFM** and can be switched to **All**.
 
@@ -63,13 +63,13 @@ The iPhone file is **FreeRadio-1.1.1.ipa** on the [latest release](https://githu
 4. Open Sideloadly and confirm the phone is listed. Drag **FreeRadio-1.1.1.ipa** into the window, enter the Apple ID, and run Sideloadly's install step. Sideloadly describes this as Download, Load IPA, Apple ID, then Sideload. Apple may ask for the password and a verification code.
 5. On iOS 16 and later, Sideloadly's FAQ says to turn on Developer Mode: **Settings → Privacy & Security**, scroll to **Developer Mode**, open it, and turn the switch on. If **Developer Mode** is not in the list yet, run the Sideloadly install once and look again. Turning the switch on asks you to restart the phone. After it starts, confirm Developer Mode if the phone asks.
 6. If the app says the developer is untrusted, Sideloadly's FAQ says: **Settings → General → Profiles/VPN & Device Management**. On current iOS that row is **VPN & Device Management**. On older iOS it is **Profiles & Device Management**. Tap the email you used, then **Trust**.
-7. Open **Free Radio** on the home screen.
+7. Open **Internet Radio Turner** on the home screen.
 
 A free Apple ID signs the app for 7 days. After that it will not open until you sideload the same file again with the same Apple ID. Sideloadly has an automatic refreshing option, handled by the Sideloadly Daemon, if the computer can see the phone over USB or over Wi-Fi. A free Apple ID can keep only 3 sideloaded apps installed at the same time. If Sideloadly says the device reached the maximum number of installed apps, remove another sideloaded app first. A paid Apple Developer account lasts up to a year and does not have that 3-app cap.
 
 ## Features
 
-- **Free Radio library**: 48 SomaFM, 68 Radio Browser, 10 Icecast, 685 TuneIn and 2 Venice Classic Radio stations. Instrumental and vocal stations are grouped separately. TuneIn stations keep their guide id. A direct stream is used when the library has one; otherwise playback asks TuneIn.
+- **Internet Radio Turner library**: 48 SomaFM, 68 Radio Browser, 10 Icecast, 685 TuneIn and 2 Venice Classic Radio stations. Instrumental and vocal stations are grouped separately. TuneIn stations keep their guide id. A direct stream is used when the library has one; otherwise playback asks TuneIn.
 - Search five free sources at the same time. Library matches are listed first, and a station that is already in the library is not shown twice:
   - **TuneIn** and **Radio Browser**: live search
   - **SomaFM**: the full channel list, filtered locally
@@ -145,9 +145,9 @@ Microsoft Store installs use:
 powershell -ExecutionPolicy Bypass -File .\scripts\install.ps1
 ```
 
-## Free Radio for Linux
+## Internet Radio Turner for Linux
 
-Free Radio for Linux is a standalone desktop app. It plays the same Free Radio library as the Cider plugin and does not need Cider installed.
+Internet Radio Turner for Linux is a standalone desktop app. It plays the same Internet Radio Turner library as the Cider plugin and does not need Cider installed.
 
 - 819 stations (SomaFM, Radio Browser, Icecast, TuneIn, DR, and Venice Classic Radio)
 - Search the library
@@ -162,21 +162,21 @@ Download [free-radio_0.3.3_all.deb](https://github.com/ouijabored66/Cider-4-Radi
 sudo apt install ./free-radio_0.3.3_all.deb
 ```
 
-`apt` installs the dependencies: Python 3, PyGObject, GTK 4, libadwaita, GStreamer (base, good, bad, and libav), glib-networking, and CA certificates. Then open **Free Radio** from the app menu, or run `free-radio`.
+`apt` installs the dependencies: Python 3, PyGObject, GTK 4, libadwaita, GStreamer (base, good, bad, and libav), glib-networking, and CA certificates. Then open **Internet Radio Turner** from the app menu, or run `free-radio`.
 
 Source: [linux-app/](linux-app/). `scripts/build-deb.sh` rebuilds `dist/free-radio_<version>_all.deb` from `linux-app/VERSION`.
 
-## Free Radio for Windows
+## Internet Radio Turner for Windows
 
 The click-by-click steps are [Easy way: Windows app](#easy-way-windows-app).
 
 `scripts/build-windows.sh`, run in an MSYS2 UCRT64 shell, builds `dist/FreeRadio-windows.zip`. The zip is `FreeRadio.exe` plus a bundled GTK 4, libadwaita, and GStreamer runtime, including the plugins used for http and https MP3, AAC, and Ogg. A clean Windows machine does not need those libraries installed. The Windows package workflow uploads that zip as the `FreeRadio-windows` artifact on every push, and attaches the same zip to a release when that release is published.
 
-## Free Radio for iPhone
+## Internet Radio Turner for iPhone
 
-A companion iPhone app (version 1.1.1) with the same Free Radio library, plus the station directories from Radio Browser, TuneIn, SomaFM and the Icecast directory. iptv-org support is included, but its radio playlist is currently unavailable upstream, so that source shows as unreachable.
+A companion iPhone app (version 1.1.1) with the same Internet Radio Turner library, plus the station directories from Radio Browser, TuneIn, SomaFM and the Icecast directory. iptv-org support is included, but its radio playlist is currently unavailable upstream, so that source shows as unreachable.
 
-- Browse the Free Radio library by group. Instrumental and vocal stations are separate (for example SomaFM and SomaFM Vocal, Jazz Instrumental and Jazz · Vocal), plus Venice Classic Radio.
+- Browse the Internet Radio Turner library by group. Instrumental and vocal stations are separate (for example SomaFM and SomaFM Vocal, Jazz Instrumental and Jazz · Vocal), plus Venice Classic Radio.
 - Search across the library and all sources at once
 - Favorites
 - Background and lock-screen playback
