@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Build dist/FreeRadio-windows.zip from an MSYS2 UCRT64 shell.
-# The zip contains FreeRadio.exe plus the GTK 4, libadwaita, and GStreamer runtime.
+# Build dist/InternetRadioTurner-windows.zip from an MSYS2 UCRT64 shell.
+# The zip contains InternetRadioTurner.exe plus the GTK 4, libadwaita, and GStreamer runtime.
 set -euo pipefail
 
 ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
@@ -25,7 +25,7 @@ python -m PyInstaller --noconfirm --clean \
   --distpath "$ROOT/dist" \
   --workpath "$ROOT/dist/pyi-work" \
   "$ROOT/linux-app/packaging/windows/free-radio.spec"
-python "$ROOT/linux-app/packaging/windows/stage_runtime.py" overlay "$STAGE" "$ROOT/dist/FreeRadio"
+python "$ROOT/linux-app/packaging/windows/stage_runtime.py" overlay "$STAGE" "$ROOT/dist/InternetRadioTurner"
 
 FIXTURES="$ROOT/dist/fixtures"
 python "$ROOT/linux-app/packaging/windows/make_fixtures.py" "$FIXTURES"
@@ -57,8 +57,8 @@ import os
 import sys
 import zipfile
 
-root = os.path.join(sys.argv[1], "dist", "FreeRadio")
-out = os.path.join(sys.argv[1], "dist", "FreeRadio-windows.zip")
+root = os.path.join(sys.argv[1], "dist", "InternetRadioTurner")
+out = os.path.join(sys.argv[1], "dist", "InternetRadioTurner-windows.zip")
 with zipfile.ZipFile(out, "w", compression=zipfile.ZIP_DEFLATED) as archive:
     for dirpath, _dirs, files in os.walk(root):
         for name in files:

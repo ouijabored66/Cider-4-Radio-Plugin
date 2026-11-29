@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build free-radio_<version>_all.deb. The app is Python, so the package is
+# Build internet-radio-turner_<version>_all.deb. The app is Python, so the package is
 # Architecture: all. The version is linux-app/VERSION.
 # Two runs with the same SOURCE_DATE_EPOCH produce the same archive.
 set -euo pipefail
@@ -20,7 +20,7 @@ if ! printf '%s' "$VERSION" | grep -Eq '^[0-9][0-9A-Za-z.+~-]*$'; then
   exit 1
 fi
 
-PKG_NAME="free-radio_${VERSION}_all.deb"
+PKG_NAME="internet-radio-turner_${VERSION}_all.deb"
 STAGE=$(mktemp -d)
 trap 'rm -rf "$STAGE"' EXIT
 

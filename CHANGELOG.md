@@ -6,6 +6,8 @@
 
 The app is renamed from Free Radio to Internet Radio Turner (the old name counted as a price reference under App Store Guideline 2.3.7). Same app, same station library. The Linux .deb and the Windows zip attached to the v0.3.5 GitHub release are built under the new name. Internal package and file names are unchanged.
 
+Release assets renamed the same day: the Linux download is `internet-radio-turner_0.3.5_all.deb` and the Windows download is `InternetRadioTurner-windows.zip` (unzips to InternetRadioTurner.exe).
+
 ### Linux app 0.3.3 / Cider plugin 0.3.2
 
 DR P6 Beat (TuneIn s45455) plays from DR's own stream, `https://live-icy.dr.dk/A/A29H.mp3`. That address returned MPEG audio from outside Denmark. TuneIn's old `.m3u` links are still followed, and an `http` address is tried again as `https` with port 80 removed. If those fail, a direct stream saved in the library is used. DR P1, P2 Klassisk, P3, P5, P6 Beat, and P8 Jazz are in the library with those verified streams.

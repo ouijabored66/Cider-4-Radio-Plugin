@@ -8,8 +8,8 @@ The short steps below are for a first install. Paths, package scripts, and the o
 
 This is the Internet Radio Turner window by itself. You do not install Cider.
 
-1. Open the [v0.3.4 release](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/tag/v0.3.4).
-2. Under **Assets**, download [FreeRadio-windows.zip](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/download/v0.3.4/FreeRadio-windows.zip).
+1. Open the [v0.3.5 release](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/tag/v0.3.5).
+2. Under **Assets**, download [InternetRadioTurner-windows.zip](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/download/v0.3.5/InternetRadioTurner-windows.zip).
 3. Open the zip. In File Explorer, click **Extract all**, then **Extract**. Leave the files together. `FreeRadio.exe` only works in that folder.
 4. Double-click **FreeRadio.exe**.
 5. Windows SmartScreen says it protected your PC. The app is unsigned, so that message is expected. Click **More info**, then **Run anyway**.
@@ -82,7 +82,7 @@ A free Apple ID signs the app for 7 days. After that it will not open until you 
 
 ## Install
 
-Download [cider-radio-plugin-0.3.2.zip](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/download/v0.3.4/cider-radio-plugin-0.3.2.zip) from the [v0.3.4 release](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/tag/v0.3.4). The zip is the same plugin on Linux, Windows, and macOS, and it unpacks as a folder already named `local.cider.radio`. Quit Cider and put that folder in Cider's plugins directory, alongside your other plugins. Cider loads it from `http://127.0.0.1:10767/plugins/local.cider.radio/plugin.js`. Start Cider, enable **Radio** if it is disabled, and open **Radio** from the menu.
+Download [cider-radio-plugin-0.3.2.zip](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/download/v0.3.4/cider-radio-plugin-0.3.2.zip) from the [v0.3.5 release](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/tag/v0.3.5). The zip is the same plugin on Linux, Windows, and macOS, and it unpacks as a folder already named `local.cider.radio`. Quit Cider and put that folder in Cider's plugins directory, alongside your other plugins. Cider loads it from `http://127.0.0.1:10767/plugins/local.cider.radio/plugin.js`. Start Cider, enable **Radio** if it is disabled, and open **Radio** from the menu.
 
 From a copy of this repository, `scripts/install.sh` copies `local.cider.radio` into the plugins directory and removes an older `radio` folder of this plugin:
 
@@ -156,21 +156,21 @@ Internet Radio Turner for Linux is a standalone desktop app. It plays the same I
 - Now playing, including a stream title or artist when the station sends one
 - Favorites: star a station from its row or the now-playing bar. The Favorites view lists them. They are saved in `~/.config/free-radio/favorites.json` (`XDG_CONFIG_HOME` is used when it is set)
 
-Download [free-radio_0.3.3_all.deb](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/download/v0.3.4/free-radio_0.3.3_all.deb) from the [v0.3.4 release](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/tag/v0.3.4). The package is published only on GitHub, not on an apt repository or any other store.
+Download [internet-radio-turner_0.3.5_all.deb](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/download/v0.3.5/internet-radio-turner_0.3.5_all.deb) from the [v0.3.5 release](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/tag/v0.3.5). The package is published only on GitHub, not on an apt repository or any other store.
 
 ```bash
-sudo apt install ./free-radio_0.3.3_all.deb
+sudo apt install ./internet-radio-turner_0.3.5_all.deb
 ```
 
 `apt` installs the dependencies: Python 3, PyGObject, GTK 4, libadwaita, GStreamer (base, good, bad, and libav), glib-networking, and CA certificates. Then open **Internet Radio Turner** from the app menu, or run `free-radio`.
 
-Source: [linux-app/](linux-app/). `scripts/build-deb.sh` rebuilds `dist/free-radio_<version>_all.deb` from `linux-app/VERSION`.
+Source: [linux-app/](linux-app/). `scripts/build-deb.sh` rebuilds `dist/internet-radio-turner_<version>_all.deb` from `linux-app/VERSION`.
 
 ## Internet Radio Turner for Windows
 
 The click-by-click steps are [Easy way: Windows app](#easy-way-windows-app).
 
-`scripts/build-windows.sh`, run in an MSYS2 UCRT64 shell, builds `dist/FreeRadio-windows.zip`. The zip is `FreeRadio.exe` plus a bundled GTK 4, libadwaita, and GStreamer runtime, including the plugins used for http and https MP3, AAC, and Ogg. A clean Windows machine does not need those libraries installed. The Windows package workflow uploads that zip as the `FreeRadio-windows` artifact on every push, and attaches the same zip to a release when that release is published.
+`scripts/build-windows.sh`, run in an MSYS2 UCRT64 shell, builds `dist/InternetRadioTurner-windows.zip`. The zip is `InternetRadioTurner.exe` plus a bundled GTK 4, libadwaita, and GStreamer runtime, including the plugins used for http and https MP3, AAC, and Ogg. A clean Windows machine does not need those libraries installed. The Windows package workflow uploads that zip as the `InternetRadioTurner-windows` artifact on every push, and attaches the same zip to a release when that release is published.
 
 ## Internet Radio Turner for iPhone
 
@@ -182,7 +182,7 @@ A companion iPhone app (version 1.1.1) with the same Internet Radio Turner libra
 - Background and lock-screen playback
 - Built with [xtool](https://github.com/xtool-org/xtool), so no Mac or Xcode is needed
 
-Version 1.1.1 is the source in [ios/](ios/). Download [FreeRadio-1.1.1.ipa](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/download/v0.3.4/FreeRadio-1.1.1.ipa) from the [v0.3.4 release](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/tag/v0.3.4). You can also build the unsigned IPA with [xtool](https://github.com/xtool-org/xtool) (`xtool dev build --ipa` inside `ios/`).
+Version 1.1.1 is the source in [ios/](ios/). Download [FreeRadio-1.1.1.ipa](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/download/v0.3.4/FreeRadio-1.1.1.ipa) from the [v0.3.5 release](https://github.com/ouijabored66/Cider-4-Radio-Plugin/releases/tag/v0.3.5). You can also build the unsigned IPA with [xtool](https://github.com/xtool-org/xtool) (`xtool dev build --ipa` inside `ios/`).
 
 ### Install
 

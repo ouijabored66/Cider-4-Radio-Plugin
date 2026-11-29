@@ -3,7 +3,7 @@
 Run from the UCRT64 Python that has PyGObject installed:
 
     python stage_runtime.py dist/runtime-stage
-    python stage_runtime.py overlay dist/runtime-stage dist/FreeRadio
+    python stage_runtime.py overlay dist/runtime-stage dist/InternetRadioTurner
 """
 
 import glob

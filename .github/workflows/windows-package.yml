@@ -1,5 +1,5 @@
 # Build the Internet Radio Turner Windows app.
-# A push uploads dist/FreeRadio-windows.zip as a workflow artifact.
+# A push uploads dist/InternetRadioTurner-windows.zip as a workflow artifact.
 # A published release also attaches that zip to the release.
 # Already published releases are left as they are.
 
@@ -54,17 +54,17 @@ jobs:
       - name: Upload the Windows zip
         uses: actions/upload-artifact@v4
         with:
-          name: FreeRadio-windows
-          path: dist/FreeRadio-windows.zip
+          name: InternetRadioTurner-windows
+          path: dist/InternetRadioTurner-windows.zip
           if-no-files-found: error
 
       - name: Play http and https streams
         shell: pwsh
-        run: ./scripts/windows-playback-check.ps1 -Exe dist/FreeRadio/FreeRadio.exe -Fixtures dist/fixtures
+        run: ./scripts/windows-playback-check.ps1 -Exe dist/InternetRadioTurner/InternetRadioTurner.exe -Fixtures dist/fixtures
 
       - name: Attach the zip to the GitHub release
         if: github.event_name == 'release'
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload "${{ github.event.release.tag_name }}" dist/FreeRadio-windows.zip --clobber
+        run: gh release upload "${{ github.event.release.tag_name }}" dist/InternetRadioTurner-windows.zip --clobber
