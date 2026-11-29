@@ -1,1 +1,3 @@
-IiIiSW50ZXJuZXQgUmFkaW8gVHVybmVyIGRlc2t0b3AgYXBwLiBUaGUgc3RhdGlvbiBsaXN0IGlzIHRoZSBDaWRlciBwbHVnaW4ncyBjYXRhbG9nLiIiIgoKX192ZXJzaW9uX18gPSAiMC4zLjUiCg==
+"""Internet Radio Turner desktop app. The station list is the Cider plugin's catalog."""
+
+__version__ = "0.3.5"
