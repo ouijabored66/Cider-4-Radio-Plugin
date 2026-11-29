@@ -1,1 +1,171 @@
-IiIiVHVybiBhIGNhdGFsb2cgc3RhdGlvbiBpbnRvIGEgc3RyZWFtIFVSTCwgdGhlIHNhbWUgd2F5IHRoZSBDaWRlciBwbHVnaW4gZG9lcy4iIiIKCmltcG9ydCBqc29uCmltcG9ydCB1cmxsaWIuZXJyb3IKaW1wb3J0IHVybGxpYi5wYXJzZQppbXBvcnQgdXJsbGliLnJlcXVlc3QKClVTRVJfQUdFTlQgPSAiSW50ZXJuZXRSYWRpb1R1cm5lci8wLjMuNSAoK2h0dHBzOi8vZ2l0aHViLmNvbS9vdWlqYWJvcmVkNjYvQ2lkZXItNC1SYWRpby1QbHVnaW4pIgpUVU5FSU4gPSAiaHR0cHM6Ly9vcG1sLnJhZGlvdGltZS5jb20vVHVuZS5hc2h4IgoKCmRlZiBmZXRjaF9ieXRlcyh1cmwsIHRpbWVvdXQ9OCwgbGltaXQ9ODE5Mik6CiAgICByZXF1ZXN0ID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdCgKICAgICAgICB1cmwsCiAgICAgICAgaGVhZGVycz17IlVzZXItQWdlbnQiOiBVU0VSX0FHRU5ULCAiUmFuZ2UiOiBmImJ5dGVzPTAte2xpbWl0IC0gMX0ifSwKICAgICkKICAgIHdpdGggdXJsbGliLnJlcXVlc3QudXJsb3BlbihyZXF1ZXN0LCB0aW1lb3V0PXRpbWVvdXQpIGFzIHJlc3BvbnNlOgogICAgICAgIHN0YXR1cyA9IGdldGF0dHIocmVzcG9uc2UsICJzdGF0dXMiLCAyMDApCiAgICAgICAgY29udGVudF90eXBlID0gcmVzcG9uc2UuaGVhZGVycy5nZXQoIkNvbnRlbnQtVHlwZSIsICIiKQogICAgICAgIGNodW5rID0gcmVzcG9uc2UucmVhZChsaW1pdCkKICAgICAgICByZXR1cm4gc3RhdHVzLCBjb250ZW50X3R5cGUsIGNodW5rCgoKZGVmIGZldGNoX3RleHQodXJsLCB0aW1lb3V0PTgpOgogICAgX3N0YXR1cywgX2NvbnRlbnRfdHlwZSwgY2h1bmsgPSBmZXRjaF9ieXRlcyh1cmwsIHRpbWVvdXQ9dGltZW91dCwgbGltaXQ9MjAwMDAwKQogICAgcmV0dXJuIGNodW5rLmRlY29kZSgidXRmLTgiLCAicmVwbGFjZSIpCgoKZGVmIHBhcnNlX3BsYXlsaXN0X3VybHModGV4dCk6CiAgICBvdXQgPSBbXQogICAgZm9yIHJhdyBpbiB0ZXh0LnNwbGl0bGluZXMoKToKICAgICAgICBsaW5lID0gcmF3LnN0cmlwKCkKICAgICAgICBpZiBub3QgbGluZSBvciBsaW5lLnN0YXJ0c3dpdGgoIiMiKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBpZiBsaW5lLmxvd2VyKCkuc3RhcnRzd2l0aCgiZmlsZSIpIGFuZCAiPSIgaW4gbGluZVs6OF06CiAgICAgICAgICAgIGtleSwgXywgdmFsdWUgPSBsaW5lLnBhcnRpdGlvbigiPSIpCiAgICAgICAgICAgIGlmIGtleS5sb3dlcigpLnN0YXJ0c3dpdGgoImZpbGUiKSBhbmQga2V5WzQ6XS5pc2RpZ2l0KCk6CiAgICAgICAgICAgICAgICBsaW5lID0gdmFsdWUuc3RyaXAoKQogICAgICAgIGlmIGxpbmUubG93ZXIoKS5zdGFydHN3aXRoKCJodHRwOi8vIikgb3IgbGluZS5sb3dlcigpLnN0YXJ0c3dpdGgoImh0dHBzOi8vIik6CiAgICAgICAgICAgIG91dC5hcHBlbmQobGluZSkKICAgIHJldHVybiBvdXQKCgpkZWYgcGFyc2VfcGxheWxpc3QodGV4dCk6CiAgICB1cmxzID0gcGFyc2VfcGxheWxpc3RfdXJscyh0ZXh0KQogICAgcmV0dXJuIHVybHNbMF0gaWYgdXJscyBlbHNlIE5vbmUKCgpkZWYgaHR0cHNfdXBncmFkZSh1cmwpOgogICAgcGFyc2VkID0gdXJsbGliLnBhcnNlLnVybHNwbGl0KHVybCkKICAgIGlmIHBhcnNlZC5zY2hlbWUgIT0gImh0dHAiOgogICAgICAgIHJldHVybiBOb25lCiAgICBwb3J0ID0gIiIgaWYgcGFyc2VkLnBvcnQgaW4gKE5vbmUsIDgwKSBlbHNlIGYiOntwYXJzZWQucG9ydH0iCiAgICBob3N0ID0gcGFyc2VkLmhvc3RuYW1lIG9yICIiCiAgICBuZXh0X3VybCA9IHVybGxpYi5wYXJzZS51cmx1bnNwbGl0KCgiaHR0cHMiLCBmIntob3N0fXtwb3J0fSIsIHBhcnNlZC5wYXRoLCBwYXJzZWQucXVlcnksIHBhcnNlZC5mcmFnbWVudCkpCiAgICByZXR1cm4gTm9uZSBpZiBuZXh0X3VybCA9PSB1cmwgZWxzZSBuZXh0X3VybAoKCmRlZiBfcGxheWxpc3RfcGF0aCh1cmwpOgogICAgcGF0aCA9IHVybGxpYi5wYXJzZS51cmxwYXJzZSh1cmwpLnBhdGgubG93ZXIoKQogICAgcmV0dXJuIHBhdGguZW5kc3dpdGgoIi5tM3UiKSBvciBwYXRoLmVuZHN3aXRoKCIubTN1OCIpIG9yIHBhdGguZW5kc3dpdGgoIi5wbHMiKQoKCmRlZiBfaXNfaGxzKHVybCk6CiAgICByZXR1cm4gdXJsbGliLnBhcnNlLnVybHBhcnNlKHVybCkucGF0aC5sb3dlcigpLmVuZHN3aXRoKCIubTN1OCIpCgoKZGVmIF91bmlxdWUodXJscyk6CiAgICBzZWVuID0gc2V0KCkKICAgIG91dCA9IFtdCiAgICBmb3IgdXJsIGluIHVybHM6CiAgICAgICAgaWYgbm90IHVybCBvciB1cmwgaW4gc2VlbjoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBzZWVuLmFkZCh1cmwpCiAgICAgICAgb3V0LmFwcGVuZCh1cmwpCiAgICByZXR1cm4gb3V0CgoKZGVmIF9odHRwc19maXJzdCh1cmwpOgogICAgdXBncmFkZWQgPSBodHRwc191cGdyYWRlKHVybCkKICAgIHJldHVybiBbdXBncmFkZWQsIHVybF0gaWYgdXBncmFkZWQgZWxzZSBbdXJsXQoKCmRlZiBfbG9va3NfbGlrZV9hdWRpbyhjb250ZW50X3R5cGUsIGNodW5rKToKICAgIGtpbmQgPSAoY29udGVudF90eXBlIG9yICIiKS5sb3dlcigpCiAgICBpZiAiYXVkaW8vIiBpbiBraW5kIG9yICJtcGVndXJsIiBpbiBraW5kIG9yICJzY3BscyIgaW4ga2luZDoKICAgICAgICByZXR1cm4gVHJ1ZQogICAgaWYgbGVuKGNodW5rKSA+PSAzIGFuZCBjaHVua1s6M10gPT0gYiJJRDMiOgogICAgICAgIHJldHVybiBUcnVlCiAgICBpZiBsZW4oY2h1bmspID49IDIgYW5kIGNodW5rWzBdID09IDB4RkYgYW5kIChjaHVua1sxXSAmIDB4RTApID09IDB4RTA6CiAgICAgICAgcmV0dXJuIFRydWUKICAgIHJldHVybiBjaHVua1s6N10gPT0gYiIjRVhUTTNVIgoKCmRlZiBwbGF5YWJsZSh1cmwpOgogICAgdHJ5OgogICAgICAgIHN0YXR1cywgY29udGVudF90eXBlLCBjaHVuayA9IGZldGNoX2J5dGVzKHVybCkKICAgIGV4Y2VwdCAoT1NFcnJvciwgdXJsbGliLmVycm9yLlVSTEVycm9yKToKICAgICAgICByZXR1cm4gRmFsc2UKICAgIGlmIHN0YXR1cyBub3QgaW4gKDIwMCwgMjA2KToKICAgICAgICByZXR1cm4gRmFsc2UKICAgIHJldHVybiBfbG9va3NfbGlrZV9hdWRpbyhjb250ZW50X3R5cGUsIGNodW5rKQoKCmRlZiBfcmVhZF9wbGF5bGlzdCh1cmwpOgogICAgZm9yIGF0dGVtcHQgaW4gX2h0dHBzX2ZpcnN0KHVybCk6CiAgICAgICAgdHJ5OgogICAgICAgICAgICByZXR1cm4gZmV0Y2hfdGV4dChhdHRlbXB0KQogICAgICAgIGV4Y2VwdCAoT1NFcnJvciwgdXJsbGliLmVycm9yLlVSTEVycm9yKToKICAgICAgICAgICAgY29udGludWUKICAgIHJldHVybiBOb25lCgoKZGVmIGV4cGFuZF9hZGRyZXNzKHVybCk6CiAgICBpZiBfaXNfaGxzKHVybCkgb3Igbm90IF9wbGF5bGlzdF9wYXRoKHVybCk6CiAgICAgICAgcmV0dXJuIF9odHRwc19maXJzdCh1cmwpCiAgICB0ZXh0ID0gX3JlYWRfcGxheWxpc3QodXJsKQogICAgaW5uZXIgPSBwYXJzZV9wbGF5bGlzdF91cmxzKHRleHQpIGlmIHRleHQgZWxzZSBbXQogICAgaWYgbm90IGlubmVyOgogICAgICAgIHJldHVybiBfaHR0cHNfZmlyc3QodXJsKQogICAgZXhwYW5kZWQgPSBbXQogICAgZm9yIGl0ZW0gaW4gaW5uZXI6CiAgICAgICAgZXhwYW5kZWQuZXh0ZW5kKF9odHRwc19maXJzdChpdGVtKSkKICAgIHJldHVybiBfdW5pcXVlKGV4cGFuZGVkKQoKCmRlZiB0dW5laW5fdXJscyhib2R5KToKICAgIG91dCA9IFtdCiAgICBmb3IgaXRlbSBpbiBib2R5IG9yIFtdOgogICAgICAgIGFkZHJlc3MgPSBpdGVtLmdldCgidXJsIikgaWYgaXNpbnN0YW5jZShpdGVtLCBkaWN0KSBlbHNlIE5vbmUKICAgICAgICBpZiBhZGRyZXNzIGFuZCAibm90Y29tcGF0aWJsZSIgbm90IGluIGFkZHJlc3MubG93ZXIoKToKICAgICAgICAgICAgb3V0LmFwcGVuZChhZGRyZXNzKQogICAgcmV0dXJuIG91dAoKCmRlZiB0dW5laW5fZW50cmllcyhndWlkZV9pZCk6CiAgICBxdWVyeSA9IHVybGxpYi5wYXJzZS51cmxlbmNvZGUoeyJpZCI6IGd1aWRlX2lkLCAicmVuZGVyIjogImpzb24ifSkKICAgIHBheWxvYWQgPSBqc29uLmxvYWRzKGZldGNoX3RleHQoZiJ7VFVORUlOfT97cXVlcnl9IiwgdGltZW91dD0xNSkpCiAgICByZXR1cm4gdHVuZWluX3VybHMocGF5bG9hZC5nZXQoImJvZHkiKSkKCgpkZWYgdHVuZWluX3N0cmVhbShndWlkZV9pZCk6CiAgICB1cmxzID0gdHVuZWluX2VudHJpZXMoZ3VpZGVfaWQpCiAgICBpZiBub3QgdXJsczoKICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoIlR1bmVJbiBnYXZlIG5vIHBsYXlhYmxlIHN0cmVhbSBmb3IgdGhpcyBzdGF0aW9uIikKICAgIHJldHVybiB1cmxzWzBdCgoKZGVmIHJlc29sdmVfc3RyZWFtKHN0YXRpb24pOgogICAgc2F2ZWQgPSBzdGF0aW9uLmdldCgic3RyZWFtVXJsIikKICAgIGlmIHNhdmVkIGFuZCBub3QgX3BsYXlsaXN0X3BhdGgoc2F2ZWQpIGFuZCBzdHIoc2F2ZWQpLnN0YXJ0c3dpdGgoImh0dHBzOi8vIik6CiAgICAgICAgcmV0dXJuIHNhdmVkCgogICAgc2VlZHMgPSBbXQogICAgc3RhdGlvbl9pZCA9IHN0YXRpb24uZ2V0KCJpZCIpIG9yICIiCiAgICBpZiBzdGF0aW9uX2lkLnN0YXJ0c3dpdGgoInRpLSIpOgogICAgICAgIHRyeToKICAgICAgICAgICAgc2VlZHMuZXh0ZW5kKHR1bmVpbl9lbnRyaWVzKHN0YXRpb25faWRbMzpdKSkKICAgICAgICBleGNlcHQgKE9TRXJyb3IsIHVybGxpYi5lcnJvci5VUkxFcnJvciwganNvbi5KU09ORGVjb2RlRXJyb3IsIFJ1bnRpbWVFcnJvciwgVmFsdWVFcnJvcik6CiAgICAgICAgICAgIHBhc3MKICAgIGlmIHNhdmVkOgogICAgICAgIHNlZWRzLmFwcGVuZChzYXZlZCkKCiAgICBmb3IgdXJsIGluIF91bmlxdWUoaXRlbSBmb3Igc2VlZCBpbiBfdW5pcXVlKHNlZWRzKSBmb3IgaXRlbSBpbiBleHBhbmRfYWRkcmVzcyhzZWVkKSk6CiAgICAgICAgaWYgX3BsYXlsaXN0X3BhdGgodXJsKSBhbmQgbm90IF9pc19obHModXJsKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBpZiBwbGF5YWJsZSh1cmwpOgogICAgICAgICAgICByZXR1cm4gdXJsCiAgICBpZiBzYXZlZDoKICAgICAgICByZXR1cm4gc2F2ZWQKICAgIHJhaXNlIFJ1bnRpbWVFcnJvcigiVHVuZUluIGdhdmUgbm8gcGxheWFibGUgc3RyZWFtIGZvciB0aGlzIHN0YXRpb24iKQo=
+"""Turn a catalog station into a stream URL, the same way the Cider plugin does."""
+
+import json
+import urllib.error
+import urllib.parse
+import urllib.request
+
+USER_AGENT = "InternetRadioTurner/0.3.5 (+https://github.com/ouijabored66/Cider-4-Radio-Plugin)"
+TUNEIN = "https://opml.radiotime.com/Tune.ashx"
+
+
+def fetch_bytes(url, timeout=8, limit=8192):
+    request = urllib.request.Request(
+        url,
+        headers={"User-Agent": USER_AGENT, "Range": f"bytes=0-{limit - 1}"},
+    )
+    with urllib.request.urlopen(request, timeout=timeout) as response:
+        status = getattr(response, "status", 200)
+        content_type = response.headers.get("Content-Type", "")
+        chunk = response.read(limit)
+        return status, content_type, chunk
+
+
+def fetch_text(url, timeout=8):
+    _status, _content_type, chunk = fetch_bytes(url, timeout=timeout, limit=200000)
+    return chunk.decode("utf-8", "replace")
+
+
+def parse_playlist_urls(text):
+    out = []
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        if line.lower().startswith("file") and "=" in line[:8]:
+            key, _, value = line.partition("=")
+            if key.lower().startswith("file") and key[4:].isdigit():
+                line = value.strip()
+        if line.lower().startswith("http://") or line.lower().startswith("https://"):
+            out.append(line)
+    return out
+
+
+def parse_playlist(text):
+    urls = parse_playlist_urls(text)
+    return urls[0] if urls else None
+
+
+def https_upgrade(url):
+    parsed = urllib.parse.urlsplit(url)
+    if parsed.scheme != "http":
+        return None
+    port = "" if parsed.port in (None, 80) else f":{parsed.port}"
+    host = parsed.hostname or ""
+    next_url = urllib.parse.urlunsplit(("https", f"{host}{port}", parsed.path, parsed.query, parsed.fragment))
+    return None if next_url == url else next_url
+
+
+def _playlist_path(url):
+    path = urllib.parse.urlparse(url).path.lower()
+    return path.endswith(".m3u") or path.endswith(".m3u8") or path.endswith(".pls")
+
+
+def _is_hls(url):
+    return urllib.parse.urlparse(url).path.lower().endswith(".m3u8")
+
+
+def _unique(urls):
+    seen = set()
+    out = []
+    for url in urls:
+        if not url or url in seen:
+            continue
+        seen.add(url)
+        out.append(url)
+    return out
+
+
+def _https_first(url):
+    upgraded = https_upgrade(url)
+    return [upgraded, url] if upgraded else [url]
+
+
+def _looks_like_audio(content_type, chunk):
+    kind = (content_type or "").lower()
+    if "audio/" in kind or "mpegurl" in kind or "scpls" in kind:
+        return True
+    if len(chunk) >= 3 and chunk[:3] == b"ID3":
+        return True
+    if len(chunk) >= 2 and chunk[0] == 0xFF and (chunk[1] & 0xE0) == 0xE0:
+        return True
+    return chunk[:7] == b"#EXTM3U"
+
+
+def playable(url):
+    try:
+        status, content_type, chunk = fetch_bytes(url)
+    except (OSError, urllib.error.URLError):
+        return False
+    if status not in (200, 206):
+        return False
+    return _looks_like_audio(content_type, chunk)
+
+
+def _read_playlist(url):
+    for attempt in _https_first(url):
+        try:
+            return fetch_text(attempt)
+        except (OSError, urllib.error.URLError):
+            continue
+    return None
+
+
+def expand_address(url):
+    if _is_hls(url) or not _playlist_path(url):
+        return _https_first(url)
+    text = _read_playlist(url)
+    inner = parse_playlist_urls(text) if text else []
+    if not inner:
+        return _https_first(url)
+    expanded = []
+    for item in inner:
+        expanded.extend(_https_first(item))
+    return _unique(expanded)
+
+
+def tunein_urls(body):
+    out = []
+    for item in body or []:
+        address = item.get("url") if isinstance(item, dict) else None
+        if address and "notcompatible" not in address.lower():
+            out.append(address)
+    return out
+
+
+def tunein_entries(guide_id):
+    query = urllib.parse.urlencode({"id": guide_id, "render": "json"})
+    payload = json.loads(fetch_text(f"{TUNEIN}?{query}", timeout=15))
+    return tunein_urls(payload.get("body"))
+
+
+def tunein_stream(guide_id):
+    urls = tunein_entries(guide_id)
+    if not urls:
+        raise RuntimeError("TuneIn gave no playable stream for this station")
+    return urls[0]
+
+
+def resolve_stream(station):
+    saved = station.get("streamUrl")
+    if saved and not _playlist_path(saved) and str(saved).startswith("https://"):
+        return saved
+
+    seeds = []
+    station_id = station.get("id") or ""
+    if station_id.startswith("ti-"):
+        try:
+            seeds.extend(tunein_entries(station_id[3:]))
+        except (OSError, urllib.error.URLError, json.JSONDecodeError, RuntimeError, ValueError):
+            pass
+    if saved:
+        seeds.append(saved)
+
+    for url in _unique(item for seed in _unique(seeds) for item in expand_address(seed)):
+        if _playlist_path(url) and not _is_hls(url):
+            continue
+        if playable(url):
+            return url
+    if saved:
+        return saved
+    raise RuntimeError("TuneIn gave no playable stream for this station")
