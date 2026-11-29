@@ -1,1 +1,55 @@
-IyBDaGFuZ2Vsb2cKCiMjIFVucmVsZWFzZWQKCiMjIyBMaW51eCBhcHAgMC4zLjUgLyBXaW5kb3dzIOKAlCAyMDI2LTExLTI4CgpUaGUgYXBwIGlzIHJlbmFtZWQgZnJvbSBGcmVlIFJhZGlvIHRvIEludGVybmV0IFJhZGlvIFR1cm5lciAodGhlIG9sZCBuYW1lIGNvdW50ZWQgYXMgYSBwcmljZSByZWZlcmVuY2UgdW5kZXIgQXBwIFN0b3JlIEd1aWRlbGluZSAyLjMuNykuIFNhbWUgYXBwLCBzYW1lIHN0YXRpb24gbGlicmFyeS4gVGhlIExpbnV4IC5kZWIgYW5kIHRoZSBXaW5kb3dzIHppcCBhdHRhY2hlZCB0byB0aGUgdjAuMy41IEdpdEh1YiByZWxlYXNlIGFyZSBidWlsdCB1bmRlciB0aGUgbmV3IG5hbWUuIEludGVybmFsIHBhY2thZ2UgYW5kIGZpbGUgbmFtZXMgYXJlIHVuY2hhbmdlZC4KCiMjIyBMaW51eCBhcHAgMC4zLjMgLyBDaWRlciBwbHVnaW4gMC4zLjIKCkRSIFA2IEJlYXQgKFR1bmVJbiBzNDU0NTUpIHBsYXlzIGZyb20gRFIncyBvd24gc3RyZWFtLCBgaHR0cHM6Ly9saXZlLWljeS5kci5kay9BL0EyOUgubXAzYC4gVGhhdCBhZGRyZXNzIHJldHVybmVkIE1QRUcgYXVkaW8gZnJvbSBvdXRzaWRlIERlbm1hcmsuIFR1bmVJbidzIG9sZCBgLm0zdWAgbGlua3MgYXJlIHN0aWxsIGZvbGxvd2VkLCBhbmQgYW4gYGh0dHBgIGFkZHJlc3MgaXMgdHJpZWQgYWdhaW4gYXMgYGh0dHBzYCB3aXRoIHBvcnQgODAgcmVtb3ZlZC4gSWYgdGhvc2UgZmFpbCwgYSBkaXJlY3Qgc3RyZWFtIHNhdmVkIGluIHRoZSBsaWJyYXJ5IGlzIHVzZWQuIERSIFAxLCBQMiBLbGFzc2lzaywgUDMsIFA1LCBQNiBCZWF0LCBhbmQgUDggSmF6eiBhcmUgaW4gdGhlIGxpYnJhcnkgd2l0aCB0aG9zZSB2ZXJpZmllZCBzdHJlYW1zLgoKIyMjIDAuMy4yCgpJbnRlcm5ldCBSYWRpbyBUdXJuZXIgZm9yIExpbnV4IGlzIGEgR1RLIGFwcCBpbiBbbGludXgtYXBwL10obGludXgtYXBwLykuIEl0IHBsYXlzIHRoZSBzYW1lIDgxMy1zdGF0aW9uIGxpYnJhcnkgYW5kIGRvZXMgbm90IG5lZWQgQ2lkZXIuIEZhdm9yaXRlcyBhcmUgc2F2ZWQgaW4gYH4vLmNvbmZpZy9mcmVlLXJhZGlvL2Zhdm9yaXRlcy5qc29uYC4gYHNjcmlwdHMvYnVpbGQtZGViLnNoYCBidWlsZHMgYGZyZWUtcmFkaW9fMC4zLjJfYWxsLmRlYmAuCgojIyMgMC4zLjEKCkNpZGVyIGltcG9ydHMgYGh0dHA6Ly8xMjcuMC4wLjE6MTA3NjcvcGx1Z2lucy9sb2NhbC5jaWRlci5yYWRpby9wbHVnaW4uanNgLiBUaGUgMC4zLjAgemlwIHVucGFja2VkIGFzIGEgZm9sZGVyIG5hbWVkIGByYWRpb2AsIHNvIEVuYWJsZSBvbiBDaWRlciA0LjAuNDAgZmFpbGVkIHdpdGggIkZhaWxlZCB0byBmZXRjaCBkeW5hbWljYWxseSBpbXBvcnRlZCBtb2R1bGUiLiBUaGUgcGx1Z2luIGZvbGRlciBpcyBub3cgYGxvY2FsLmNpZGVyLnJhZGlvYC4gYHNjcmlwdHMvaW5zdGFsbC5zaGAgaW5zdGFsbHMgdGhhdCBmb2xkZXIgYW5kIHJlbW92ZXMgYW4gb2xkZXIgYHJhZGlvYCBjb3B5IG9mIHRoaXMgcGx1Z2luLiBUaGUgc3RhdGlvbiBsaWJyYXJ5IGlzIHVuY2hhbmdlZC4gYHBsdWdpbi5qc2AgZGVmaW5lcyBgcHJvY2Vzc2Agd2hlbiB0aGUgcGFnZSBkb2VzIG5vdCBhbHJlYWR5IGhhdmUgaXQsIHdoaWNoIGlzIGhvdyB0aGUgVnVlIGJ1aWxkIHJlYWRzIGBwcm9jZXNzLmVudi5OT0RFX0VOVmAuCgpJbnN0YWxsIGluc3RydWN0aW9ucyBjb3ZlciBtYWNPUyBhdCBgfi9MaWJyYXJ5L0FwcGxpY2F0aW9uIFN1cHBvcnQvc2guY2lkZXIuZ2VudGVuL3BsdWdpbnMvbG9jYWwuY2lkZXIucmFkaW9gLiBUaGVzZSBtYWNPUyBzdGVwcyBoYXZlIG5vdCBiZWVuIHJldGVzdGVkIG9uIGEgcmVhbCBNYWMgYWZ0ZXIgdGhlIHJlbmFtZS4KCk9uIExpbnV4IHRoZSBzY3JpcHQgdXNlcyBgfi8uY29uZmlnL3NoLmNpZGVyLmdlbnRlbi9wbHVnaW5zYC4gSXQgdXNlcyB0aGUgRmxhdHBhayBmb2xkZXIgYH4vLnZhci9hcHAvc2guY2lkZXIuQ2lkZXIvY29uZmlnL3NoLmNpZGVyLmdlbnRlbi9wbHVnaW5zYCB3aGVuIHRoYXQgaXMgdGhlIENpZGVyIGRhdGEgZm9sZGVyIGFscmVhZHkgb24gZGlzay4gT24gV2luZG93cywgYHNjcmlwdHMvaW5zdGFsbC5wczFgIHVzZXMgYCVBUFBEQVRBJVxDMldpbmRvd3NccGx1Z2luc2Agd2hlbiB0aGF0IGZvbGRlciBleGlzdHMgYW5kIHdoZW4gQ2lkZXIgaGFzIG5vdCBjcmVhdGVkIGEgZGF0YSBmb2xkZXIgeWV0LgoKIyMgMC4zLjAgLyBpT1MgMS4xLjEg4oCUIDIwMjYtMTEtMTQKClRoZSBJbnRlcm5ldCBSYWRpbyBUdXJuZXIgbGlicmFyeSBpcyBidWlsdCBpbnRvIHRoZSBDaWRlciBwbHVnaW4gYW5kIHRoZSBpUGhvbmUgYXBwLiBUaGUgcGx1Z2luIHJlbGVhc2Ugc3RheXMgKiowLjMuMCoqLiBUaGUgaVBob25lIGFwcCBpcyAqKjEuMS4xKiouCgojIyMgTGlicmFyeSAoODEzKQoKLSBTb21hRk0gNDggKDI3IGluc3RydW1lbnRhbCwgMjEgdm9jYWwpCi0gUmFkaW8gQnJvd3NlciA2OCAoNTQgaW5zdHJ1bWVudGFsLCAxNCB2b2NhbCkKLSBJY2VjYXN0IDEwICgxIGluc3RydW1lbnRhbCwgOSB2b2NhbCkKLSBUdW5lSW4gNjg1ICg0MTggaW5zdHJ1bWVudGFsLCAyNjcgdm9jYWwpCi0gVmVuaWNlIENsYXNzaWMgUmFkaW8gMiAoVkNSIEF1ZGl0b3JpdW0sIFZDUiBDbGFzc2ljYSspCgpWb2NhbCBhbmQgaW5zdHJ1bWVudGFsIHN0YXRpb25zIGFyZSBpbiBzZXBhcmF0ZSBncm91cHMuIEVhY2ggc3RhdGlvbiBzdG9yZXMgaXRzIHNvdXJjZSBhbmQgYSBob21lcGFnZS4gU3RyZWFtIGFkZHJlc3NlcyBhcmUgdGhlIGJyb2FkY2FzdGVyJ3Mgb3duIGFuZCBhcmUgbm90IHJld3JpdHRlbi4gVHVuZUluIGVudHJpZXMga2VlcCB0aGVpciBndWlkZSBpZC4KCk5ld3MsIHNwb3J0cywgc2Nhbm5lciwgYW5kIG5vbi1FbmdsaXNoIHN0YXRpb25zIGZyb20gdGhlIGVhcmxpZXIgY2xlYW51cCB3ZXJlIG5vdCBhZGRlZCBiYWNrLiBUaGUgZWlnaHQgdmlzdWFsaXplciBjaGFubmVscyBzdGF5IG9uIHRoZSBKZWxseWZpbiBzZXJ2ZXIuCgpGaXZlIFR1bmVJbiBlbnRyaWVzIGluIHRoZSBvcmlnaW5hbCBpbnN0cnVtZW50YWwgZXhwb3J0IHdlcmUgdGhlIHNhbWUgc3RhdGlvbnMgYXMgdGhlIG1haW4gbGlzdCAoUGVyZmVjdE1vb2RzLCBSTU5pbnN0cnVtZW50YWwsIDE4MS5GTSBDbGFzc2ljYWwgR3VpdGFyLCBZb3VyIENsYXNzaWNhbCBQZWFjZWZ1bCBQaWFubywgTmF0dXJlIFJhZGlvIFJhaW4pLiBPbmUgY29weSBvZiBlYWNoIGlzIGtlcHQuCgpFdmVyeSBkaXJlY3Qgc3RyZWFtIGFuc3dlcmVkLCBhbmQgYWxsIDQyMyBUdW5lSW4gaWRzIHJldHVybmVkIGEgcGxheWFibGUgYWRkcmVzcy4gQ2FsbSBSYWRpbyAtIFNvbG8gUGlhbm8gdGltZWQgb3V0IG9uY2UgYW5kIHBsYXllZCBvbiB0aGUgcmV0cnksIHNvIGl0IGlzIGluY2x1ZGVkLiBUd28gUmFkaW8gQnJvd3NlciBzdGF0aW9ucyAoUmFkaW8gQXJ0IC0gUmVsYXhpbmcsIFNsZWVwIFJhZGlvKSBoYWQgbm8gZGlyZWN0b3J5IHV1aWQ7IHRoZXkgc3RpbGwgcGxheSBmcm9tIHRoZSBzYXZlZCBzdHJlYW0gYWRkcmVzcy4KCiMjIDAuMi4wIOKAlCAyMDI2LTExLTEwCgpTb21hRk0sIHRoZSBJY2VjYXN0IGRpcmVjdG9yeSBhbmQgaXB0di1vcmcgam9pbmVkIFR1bmVJbiBhbmQgUmFkaW8gQnJvd3NlciBpbiB0aGUgQ2lkZXIgcGx1Z2luLgoKIyMgaU9TIDEuMCDigJQgMjAyNi0xMS0xMAoKRmlyc3QgSW50ZXJuZXQgUmFkaW8gVHVybmVyIGlQaG9uZSBidWlsZDogUmFkaW8gQnJvd3NlciwgVHVuZUluLCBTb21hRk0sIEljZWNhc3QgYW5kIGlwdHYtb3JnLCB3aXRoIGZhdm9yaXRlcyBhbmQgbG9jay1zY3JlZW4gcGxheWJhY2suCgojIyAwLjEuMSDigJQgMjAyNi0xMS0wNwoKRmlyc3QgQ2lkZXIgNCBidWlsZC4gU2VhcmNoIGFuZCBwbGF5IFR1bmVJbiBhbmQgUmFkaW8gQnJvd3NlciBpbnNpZGUgQ2lkZXIuCg==
+# Changelog
+
+## Unreleased
+
+### Linux app 0.3.5 / Windows — 2026-11-28
+
+The app is renamed from Free Radio to Internet Radio Turner (the old name counted as a price reference under App Store Guideline 2.3.7). Same app, same station library. The Linux .deb and the Windows zip attached to the v0.3.5 GitHub release are built under the new name. Internal package and file names are unchanged.
+
+### Linux app 0.3.3 / Cider plugin 0.3.2
+
+DR P6 Beat (TuneIn s45455) plays from DR's own stream, `https://live-icy.dr.dk/A/A29H.mp3`. That address returned MPEG audio from outside Denmark. TuneIn's old `.m3u` links are still followed, and an `http` address is tried again as `https` with port 80 removed. If those fail, a direct stream saved in the library is used. DR P1, P2 Klassisk, P3, P5, P6 Beat, and P8 Jazz are in the library with those verified streams.
+
+### 0.3.2
+
+Internet Radio Turner for Linux is a GTK app in [linux-app/](linux-app/). It plays the same 813-station library and does not need Cider. Favorites are saved in `~/.config/free-radio/favorites.json`. `scripts/build-deb.sh` builds `free-radio_0.3.2_all.deb`.
+
+### 0.3.1
+
+Cider imports `http://127.0.0.1:10767/plugins/local.cider.radio/plugin.js`. The 0.3.0 zip unpacked as a folder named `radio`, so Enable on Cider 4.0.40 failed with "Failed to fetch dynamically imported module". The plugin folder is now `local.cider.radio`. `scripts/install.sh` installs that folder and removes an older `radio` copy of this plugin. The station library is unchanged. `plugin.js` defines `process` when the page does not already have it, which is how the Vue build reads `process.env.NODE_ENV`.
+
+Install instructions cover macOS at `~/Library/Application Support/sh.cider.genten/plugins/local.cider.radio`. These macOS steps have not been retested on a real Mac after the rename.
+
+On Linux the script uses `~/.config/sh.cider.genten/plugins`. It uses the Flatpak folder `~/.var/app/sh.cider.Cider/config/sh.cider.genten/plugins` when that is the Cider data folder already on disk. On Windows, `scripts/install.ps1` uses `%APPDATA%\C2Windows\plugins` when that folder exists and when Cider has not created a data folder yet.
+
+## 0.3.0 / iOS 1.1.1 — 2026-11-14
+
+The Internet Radio Turner library is built into the Cider plugin and the iPhone app. The plugin release stays **0.3.0**. The iPhone app is **1.1.1**.
+
+### Library (813)
+
+- SomaFM 48 (27 instrumental, 21 vocal)
+- Radio Browser 68 (54 instrumental, 14 vocal)
+- Icecast 10 (1 instrumental, 9 vocal)
+- TuneIn 685 (418 instrumental, 267 vocal)
+- Venice Classic Radio 2 (VCR Auditorium, VCR Classica+)
+
+Vocal and instrumental stations are in separate groups. Each station stores its source and a homepage. Stream addresses are the broadcaster's own and are not rewritten. TuneIn entries keep their guide id.
+
+News, sports, scanner, and non-English stations from the earlier cleanup were not added back. The eight visualizer channels stay on the Jellyfin server.
+
+Five TuneIn entries in the original instrumental export were the same stations as the main list (PerfectMoods, RMNinstrumental, 181.FM Classical Guitar, Your Classical Peaceful Piano, Nature Radio Rain). One copy of each is kept.
+
+Every direct stream answered, and all 423 TuneIn ids returned a playable address. Calm Radio - Solo Piano timed out once and played on the retry, so it is included. Two Radio Browser stations (Radio Art - Relaxing, Sleep Radio) had no directory uuid; they still play from the saved stream address.
+
+## 0.2.0 — 2026-11-10
+
+SomaFM, the Icecast directory and iptv-org joined TuneIn and Radio Browser in the Cider plugin.
+
+## iOS 1.0 — 2026-11-10
+
+First Internet Radio Turner iPhone build: Radio Browser, TuneIn, SomaFM, Icecast and iptv-org, with favorites and lock-screen playback.
+
+## 0.1.1 — 2026-11-07
+
+First Cider 4 build. Search and play TuneIn and Radio Browser inside Cider.
